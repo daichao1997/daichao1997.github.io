@@ -31,7 +31,7 @@ Image noise is random variation of brightness or color information in images, an
 
 ### Backlight
 
-The process of illuminating the subject from the back. The lighting instrument and the viewer face each other, with the subject in between, creating a **glowing** effect on the edges of subject, which helps to seperate the subject and the background. In photography, a back light (often the sun) that is about sixteen times more intense than the **key light** produces a **silhouette**.
+The process of illuminating the subject from the back. The lighting instrument and the viewer face each other, with the subject in between, creating a **glowing** effect on the edges of subject, which helps to separate the subject and the background. In photography, a back light (often the sun) that is about sixteen times more intense than the **key light** produces a **silhouette**.
 
 ### Dynamic range
 
